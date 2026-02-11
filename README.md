@@ -29,7 +29,7 @@ digit-mnist-api/
 │  ├─ __init__.py
 │  ├─ model.py         # CNN architecture
 │  └─ train.py         # Training script
-├─ artifacts/
+├─ saved_models/
 │  └─ model.keras      # Saved model (generated after training)
 ├─ tests/
 ├─ Dockerfile
@@ -68,7 +68,7 @@ pip install -r requirements.txt
 
 ## Train the Model
 
-This downloads MNIST automatically and saves the trained model to the `artifacts/` folder.
+This downloads MNIST automatically and saves the trained model to the `saved_models/` folder.
 
 ```bash
 python -m ml.train
@@ -77,7 +77,7 @@ python -m ml.train
 Verify:
 
 ```bash
-ls artifacts
+ls saved_models
 ```
 
 ---

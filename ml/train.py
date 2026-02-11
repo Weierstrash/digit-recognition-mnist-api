@@ -23,7 +23,7 @@ def main():
 
     train_ds = (
         tf.data.Dataset.from_tensor_slices((x_train, y_train))
-        .map(preprocess, num_parallel_calls=tf.data.AUTOTUNE)
+        .map(preprocess, num_parallel_calls=tf.data.AUTOTUNE) #runnng preprocessing in paralell
         .shuffle(10_000)
         .batch(128)
         .prefetch(tf.data.AUTOTUNE)

@@ -42,6 +42,6 @@ def predict_image_bytes(image_bytes: bytes) -> Tuple[int, List[float]]:
 
     logits = model(x, training=False).numpy()[0]   # shape (10,)
     probs = tf.nn.softmax(logits).numpy().tolist()
-    pred = int(np.argmax(probs))
+    pred = int(np.argmax(probs)) #the highest probability corresponds to the most likely digit
     return pred, probs
 
